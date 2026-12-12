@@ -1,0 +1,97 @@
+```css
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071426;
+    color: white;
+}
+
+header {
+    background: #0b1d35;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    color: #00bfff;
+}
+
+nav {
+    background: #122744;
+    padding: 15px;
+    text-align: center;
+}
+
+nav button {
+    padding: 12px 25px;
+    margin: 5px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.dashboard {
+    flex: 3;
+}
+
+.sidebar {
+    flex: 1;
+}
+
+#map {
+    height: 450px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card {
+    background: #132b49;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: 1px solid #00bfff;
+}
+
+.card h3 {
+    color: #00bfff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    margin: 8px 0;
+}
+
+.report-section {
+    text-align: center;
+    padding: 25px;
+}
+
+.report-section button {
+    background: #e63946;
+    padding: 15px 30px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+}
+```

@@ -1,0 +1,60 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crisis Response Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+<body>
+
+<header>
+    <h1>🚨 Crisis Response & Relief Coordination</h1>
+    <p>Emergency Mapping and Safe Route Navigation</p>
+</header>
+
+<nav>
+    <button onclick="showHome()">Home</button>
+    <button onclick="showReport()">Report Hazard</button>
+    <button onclick="showShelters()">Relief Shelters</button>
+</nav>
+
+<div class="container">
+
+    <section class="dashboard">
+        <h2>Live Emergency Map</h2>
+        <div id="map"></div>
+    </section>
+
+    <section class="sidebar">
+        <h2>Nearest Relief Shelter</h2>
+        <div class="card">
+            <h3>Green Valley Relief Shelter</h3>
+            <p>Capacity: 200 people</p>
+            <p>Available: 80 people</p>
+            <p>Status: 🟢 Open</p>
+        </div>
+
+        <div class="card">
+            <h3>Live Resources</h3>
+            <p>🍚 Food Supplies: 80%</p>
+            <p>💧 Water Supplies: 75%</p>
+            <p>💊 Medicines: 90%</p>
+        </div>
+    </section>
+
+</div>
+
+<section class="report-section">
+    <h2>Report a Road Hazard</h2>
+    <button onclick="showReport()">Report Now</button>
+</section>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+```
