@@ -1,4 +1,4 @@
-```javascript
+javascript
 // Initialize Map
 var map = L.map('map').setView([15.3647, 75.1239], 13);
 
@@ -48,4 +48,3 @@ function showReport() {
 function showShelters() {
     alert("Relief Shelter Module will be added in the next step!");
 }
-```

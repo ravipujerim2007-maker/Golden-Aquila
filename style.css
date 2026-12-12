@@ -94,4 +94,8 @@ nav button {
         flex-direction: column;
     }
 }
-```
+#map{
+    height:400px;
+    width:100%
+    border-radius:10px;
+}
